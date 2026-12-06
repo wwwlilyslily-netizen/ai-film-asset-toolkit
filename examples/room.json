@@ -1,0 +1,12 @@
+{
+  "room": {"width": 12.0, "length": 9.0, "height": 5.0,
+           "alcove": {"x0": 3.0, "x1": 9.0, "depth": 0.6, "height": 3.6},
+           "cornice_height": 0.38, "cornice_depth": 0.32},
+  "camera": {"position": [6.0, 8.7, 1.25], "yaw_deg": 0, "tilt_deg": 18, "focal_mm": 16,
+             "resolution": [1920, 1080]},
+  "light_centre": [6.0, 3.0, 2.5],
+  "textures": {
+    "_comment": "Paths relative to this file. Leave a key out to get a flat placeholder colour.",
+    "long_wall": null, "pier": null, "alcove": null, "floor": null, "ceiling": null, "cornice": null
+  }
+}
